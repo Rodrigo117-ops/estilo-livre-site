@@ -1,0 +1,20 @@
+:root{
+  --el-dark:#0f1012;         
+  --el-gray:#191b1f;         
+  --el-accent:#f0b35a;       
+  --el-accent-2:#9ad0c2;     
+}
+body{ background: var(--el-dark); color:#e9ecef; scroll-behavior:smooth; }
+header .navbar{ transition: box-shadow .25s ease, background-color .25s ease; }
+.navbar-blur{ background-color: rgba(15,16,18,.85)!important; backdrop-filter: saturate(150%) blur(10px); box-shadow: 0 8px 30px rgba(0,0,0,.2); }
+.brand-badge{ background: linear-gradient(135deg, var(--el-accent), var(--el-accent-2)); -webkit-background-clip:text; background-clip:text; color:transparent; font-weight:800; letter-spacing:.5px; }
+.banner{ min-height: 80vh; display:grid; place-items:center; background: radial-gradient(1200px 500px at 80% 20%, rgba(154,208,194,.12), transparent), radial-gradient(1200px 500px at 10% 80%, rgba(240,179,90,.12), transparent); }
+.section-title{ font-weight:800; letter-spacing:.5px; }
+.card.el{ border:1px solid rgba(255,255,255,.07); background: linear-gradient(180deg, rgba(255,255,255,.03), rgba(255,255,255,.01)); box-shadow:0 8px 30px rgba(0,0,0,.15); }
+.icon-round{ width:56px; height:56px; border-radius:100vmax; display:grid; place-items:center; background: rgba(240,179,90,.12); color:var(--el-accent); border:1px solid rgba(240,179,90,.35) }
+.btn-cta{ background: var(--el-accent); border:none; color:#161616; font-weight:700; }
+.btn-cta:hover{ filter:brightness(.95); }
+.footer{ background:#0b0c0e; border-top: 1px solid rgba(255,255,255,.06); }
+.btn:focus,.form-control:focus,.nav-link:focus{ box-shadow:0 0 0 .25rem rgba(240,179,90,.25)!important; }
+img.logo{ height: 36px; width:auto; border-radius:.5rem; }
+.gallery img{ object-fit: cover; }
